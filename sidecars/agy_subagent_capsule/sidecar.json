@@ -1,0 +1,10 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "description": "Runtime CDP enhancer adding category-colored SVG icons and pill badges to Antigravity subagent rows.",
+  "display_name": "agy-subagent-capsule",
+  "has_web_ui": false,
+  "restart_policy": "always"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "agy-subagent-capsule",
+  "displayName": "agy-subagent-capsule",
+  "version": "1.0.0",
+  "description": "Adds category-colored icons and Nano Banana-style pill badges to standard Antigravity subagent rows via runtime CDP injection.",
+  "logo": "logo.svg"
+}
