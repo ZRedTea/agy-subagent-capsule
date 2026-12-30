@@ -9,6 +9,8 @@
 
 为 Antigravity 子代理对话行添加分类图标、发光徽章与简洁消息着色
 
+*使用Gemini Neon进行制作，有概率出现问题请提交到 Issues*
+
 [![Node](https://badgen.net/badge/Node/22+/blue)](#本地验证)
 [![Platform](https://badgen.net/badge/Platform/Windows/yellow)](#快速开始)
 [![License](https://badgen.net/badge/License/MITNC-1.0/red)](./LICENSE)
@@ -47,7 +49,7 @@
 
 在 Google Antigravity 桌面版中，不同职责的子代理在对话里看起来几乎一模一样，同时启动多个时不容易一眼区分。`agy-subagent-capsule` 会在不改动客户端文件的前提下，为子代理行自动补上清晰的分类视觉区分。
 
-**作者**：红茶ZRedTea（`ZRedTea`）
+**作者Tips**：其实就是看只有NB3有特效，别的都没有所以强迫症想统一一下，这样看着也好看
 
 ---
 

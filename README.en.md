@@ -9,6 +9,8 @@
 
 Category icons, glowing pill badges, and subtle reply accents for Antigravity subagent rows
 
+*Built with Gemini Neon — issues may occasionally occur; please report them in Issues.*
+
 [![Node](https://badgen.net/badge/Node/22+/blue)](#local-verification)
 [![Platform](https://badgen.net/badge/Platform/Windows/yellow)](#quick-start)
 [![License](https://badgen.net/badge/License/MITNC-1.0/red)](./LICENSE)
@@ -47,7 +49,7 @@ Category icons, glowing pill badges, and subtle reply accents for Antigravity su
 
 In the Google Antigravity desktop app, subagents with different roles look nearly identical in chat, making it harder to tell them apart at a glance when several run together. `agy-subagent-capsule` adds clear visual distinction to subagent rows automatically without modifying any app files.
 
-**Author**: 红茶ZRedTea (`ZRedTea`)
+**Author Tips**: Honestly, I just noticed only NB3 had visual effects while none of the others did, so my perfectionism kicked in to unify them — it looks nicer this way too.
 
 ---
 
